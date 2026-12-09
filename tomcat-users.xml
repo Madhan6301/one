@@ -40,7 +40,7 @@
   <user username="robot" password="<must-be-changed>" roles="manager-script"/>
 -->
 <!--
-  The sample user and role entries below are intended for use with the
+  Changed text here, The sample user and role entries below are intended for use with the
   examples web application. They are wrapped in a comment and thus are ignored
   when reading this file. If you wish to configure these users for use with the
   examples web application, do not forget to remove the <!.. ..> that surrounds
